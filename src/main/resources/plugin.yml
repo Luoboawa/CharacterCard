@@ -1,0 +1,28 @@
+name: CharacterCard
+version: '1.0.1'
+main: cc.CharacterCard
+api-version: '26.4'
+folia-supported: true
+softdepend: [PlaceholderAPI, LuckPerms]
+description: 原版 Dialog 角色档案与双向关系
+commands:
+  card:
+    description: 打开人物档案
+    usage: /card [create|edit|height|view|relation|request|admin|reload]
+permissions:
+  charactercard.use:
+    default: true
+  charactercard.create:
+    default: true
+  charactercard.edit:
+    default: true
+  charactercard.view:
+    default: true
+  charactercard.height:
+    default: true
+  charactercard.relation:
+    default: true
+  charactercard.admin:
+    default: op
+  charactercard.reload:
+    default: op

@@ -1,0 +1,7 @@
+# 潜行右键玩家查看档案
+shift-right-click: true
+# 两个字段独立计时，创建时开始
+name-cooldown-hours: 24
+height-cooldown-hours: 24
+# 每位申请者两次发起关系申请的最短间隔
+request-cooldown-seconds: 60
